@@ -7,7 +7,7 @@ Each Working Group provides an update on their progress and priorities roughly o
 
 | Working Group | Date |
 |----|----|
-| [wg-access-subscriptions](TBD) | 2019-05-01 15:30 UTC 
+| [wg-access-subscriptions](https://github.com/ampproject/wg-access-subscriptions/wiki/Status-Update---May-2019) | 2019-05-01 15:30 UTC 
 
 # Upcoming updates
 
