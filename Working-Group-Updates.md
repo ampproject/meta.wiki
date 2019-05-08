@@ -8,13 +8,12 @@ Each Working Group provides an update on their progress and priorities roughly o
 | Working Group | Date |
 |----|----|
 | [wg-access-subscriptions](https://github.com/ampproject/wg-access-subscriptions/wiki/Status-Update---May-2019) | 2019-05-01 15:30 UTC 
+| [Ads](https://github.com/ampproject/wg-ads/issues/7) & [Analytics](https://github.com/ampproject/wg-analytics/issues/7) | 2019-05-08 20:00 UTC |
 
 # Upcoming updates
 
 | Working Group | [Design Review](https://github.com/ampproject/amphtml/labels/Type%3A%20Design%20Review) |
 | ---- | ---- |
-| Access control and subscriptions | 2019-05-01 15:30 UTC |
-| [Ads](https://github.com/ampproject/wg-ads/issues/7) & [Analytics](https://github.com/ampproject/wg-analytics/issues/7) | 2019-05-08 20:00 UTC |
 | AMP4Email | 2019-05-16 00:00 UTC |
 | Infrastructure | 2019-05-22 15:30 UTC |
 | Outreach | 2019-05-29 20:00 UTC |
