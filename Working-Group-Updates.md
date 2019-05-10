@@ -2,6 +2,7 @@ Each Working Group provides an update on their progress and priorities roughly o
 
 - [Past updates](#past-updates)
 - [Upcoming updates](#upcoming-updates)
+- [Instructions for update presenters](#instructions-for-update-presenters)
 
 # Past updates
 
