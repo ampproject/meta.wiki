@@ -24,4 +24,10 @@ Each Working Group provides an update on their progress and priorities roughly o
 | Validation & caching| 2019-06-12 15:30 UTC |
 | Viewers | 2019-06-19 20:00 UTC |
 
+# Instructions for update presenters
 
+- Cover high level updates of what your Working Group has been working on since your last update (or ~3 months) and what your priorities are for the next 3 months.
+- By default the WG facilitator will prepare and present the update, but the facilitator may designate someone else to fulfill these roles.
+- Aim for your update to be ~10-15 minutes.
+- Prepare your update as a wiki entry or GitHub issue in the WG repo, e.g. [access & subscriptions wiki](https://github.com/ampproject/wg-access-subscriptions/wiki/Status-Update---May-2019) and [ads issue](https://github.com/ampproject/wg-ads/issues/7).
+- Update the [issue for the design review you are presenting at](https://github.com/ampproject/amphtml/labels/Type%3A%20Design%20Review) and this wiki page to point to your update wiki page/issue.
