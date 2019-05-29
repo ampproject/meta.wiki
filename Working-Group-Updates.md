@@ -22,8 +22,8 @@ Each Working Group provides an update on their progress and priorities roughly o
 | Runtime | 2019-06-12 15:30 UTC |
 | Stories | 2019-06-19 20:00 UTC |
 | UI & accessibility | 2019-06-27 00:00 UTC |
-| Validation & caching| 2019-06-12 15:30 UTC |
-| Viewers | 2019-06-19 20:00 UTC |
+| Validation & caching| 2019-07-10 20:00 UTC |
+| Viewers | 2019-07-17 00:00 UTC |
 
 # Instructions for update presenters
 
