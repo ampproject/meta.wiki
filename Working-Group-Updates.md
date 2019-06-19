@@ -20,7 +20,7 @@ Each Working Group provides an update on their progress and priorities roughly o
 
 | Working Group | [Design Review](https://github.com/ampproject/amphtml/labels/Type%3A%20Design%20Review) |
 | ---- | ---- |
-| Stories | 2019-06-19 20:00 UTC |
+| [Stories](https://github.com/ampproject/wg-stories/issues/14) | 2019-06-19 20:00 UTC |
 | UI & accessibility | 2019-06-27 00:00 UTC |
 | Validation & caching| 2019-07-10 20:00 UTC |
 | Viewers | 2019-07-18 00:00 UTC |
