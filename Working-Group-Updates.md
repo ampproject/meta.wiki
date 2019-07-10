@@ -22,7 +22,7 @@ Each Working Group provides an update on their progress and priorities roughly o
 
 | Working Group | [Design Review](https://github.com/ampproject/amphtml/labels/Type%3A%20Design%20Review) |
 | ---- | ---- |
-| Validation & caching| 2019-07-10 20:00 UTC |
+| [Validation & caching](https://github.com/ampproject/wg-caching/wiki/Status-Update-July-2019)| 2019-07-10 20:00 UTC |
 | Viewers | 2019-07-18 00:00 UTC |
 
 # Instructions for update presenters
