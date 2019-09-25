@@ -8,6 +8,8 @@ Each Working Group provides an update on their progress and priorities roughly o
 
 | Working Group | Date |
 |----|----|
+| [Stories](https://github.com/ampproject/wg-stories/issues/17) | 2019-09-25 15:30 UTC |
+| [Runtime](https://github.com/ampproject/wg-runtime/issues/19) | 2019-09-25 15:30 UTC |
 | [Performance](https://github.com/ampproject/wg-performance/issues/18) | 2019-09-11 20:00 UTC |
 | Outreach | 2019-09-04 15:30 UTC |
 | [Infrastructure](https://github.com/ampproject/wg-infra/wiki/Status-Update-August-2019) | 2019-08-29 00:00 UTC |
@@ -31,8 +33,6 @@ Each Working Group provides an update on their progress and priorities roughly o
 
 | Working Group | [Design Review](https://github.com/ampproject/amphtml/labels/Type%3A%20Design%20Review) |
 | ---- | ---- |
-| Runtime | 2019-09-25 15:30 UTC |
-| Stories | 2019-09-25 15:30 UTC |
 | UI & accessibility | 2019-10-02 20:00 UTC |
 | Validation & caching | 2019-10-16 15:30 UTC |
 | Viewers | 2019-10-23 20:00 UTC |
