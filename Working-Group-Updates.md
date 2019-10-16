@@ -4,6 +4,24 @@ Each Working Group provides an update on their progress and priorities roughly o
 - [Upcoming updates](#upcoming-updates)
 - [Instructions for update presenters](#instructions-for-update-presenters)
 
+# Upcoming updates
+
+| Working Group | [Design Review](https://github.com/ampproject/amphtml/labels/Type%3A%20Design%20Review) |
+| ---- | ---- |
+| Viewers | 2019-10-23 20:00 UTC |
+| Access & Subscriptions | 2019-11-06 16:30 UTC |
+| Ads | 2019-11-13 21:00 UTC |
+| AMP4Email | 2019-11-21 01:00 UTC |
+| Analytics | 2019-12-04 21:00 UTC |
+| Infrastructure | 2019-12-12 01:00 UTC |
+| Outreach | 2019-12-18 16:30 UTC |
+| Performance | 2020-01-08 16:30 UTC |
+| Runtime | 2020-01-15 21:00 UTC |
+| Stories | 2020-01-23 01:00 UTC |
+| UI & accessibility | 2020-01-29 16:30 UTC |
+| Validation & caching | 2020-02-05 21:00 UTC |
+| Viewers | 2020-02-13 01:00 UTC |
+
 # Past updates
 
 | Working Group | Date |
@@ -30,13 +48,6 @@ Each Working Group provides an update on their progress and priorities roughly o
 | [AMP4Email](https://github.com/ampproject/wg-amp4email/issues/2) | 2019-05-16 00:00 UTC |
 | [Ads](https://github.com/ampproject/wg-ads/issues/7) & [Analytics](https://github.com/ampproject/wg-analytics/issues/7) | 2019-05-08 20:00 UTC |
 | [wg-access-subscriptions](https://github.com/ampproject/wg-access-subscriptions/wiki/Status-Update---May-2019) | 2019-05-01 15:30 UTC 
-
-# Upcoming updates
-
-| Working Group | [Design Review](https://github.com/ampproject/amphtml/labels/Type%3A%20Design%20Review) |
-| ---- | ---- |
-| Viewers | 2019-10-23 20:00 UTC |
-
 
 # Instructions for update presenters
 
