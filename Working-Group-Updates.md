@@ -27,7 +27,7 @@ Each Working Group provides an update on their progress and priorities roughly o
 | Working Group | Date |
 |----|----|
 | [Validation & caching](https://github.com/ampproject/wg-caching/wiki/Status-Update-October-2019) | 2019-10-16 15:30 UTC |
-| [UI & accessibility](https://github.com/ampproject/wg-ui-and-a11y/issues/30) | 2019-10-16 20:00 UTC |
+| [UI & accessibility](https://github.com/ampproject/wg-ui-and-a11y/issues/30) | 2019-10-16 15:30 UTC |
 | [Stories](https://github.com/ampproject/wg-stories/issues/17) | 2019-09-25 15:30 UTC |
 | [Runtime](https://github.com/ampproject/wg-runtime/issues/19) | 2019-09-25 15:30 UTC |
 | [Performance](https://github.com/ampproject/wg-performance/issues/18) | 2019-09-11 20:00 UTC |
