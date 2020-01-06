@@ -8,10 +8,6 @@ Each Working Group provides an update on their progress and priorities roughly o
 
 | Working Group | [Design Review](https://github.com/ampproject/amphtml/labels/Type%3A%20Design%20Review) |
 | ---- | ---- |
-| AMP4Email | 2019-11-21 01:00 UTC |
-| Analytics | 2019-12-04 21:00 UTC |
-| Infrastructure | 2019-12-12 01:00 UTC |
-| Outreach | 2019-12-18 16:30 UTC |
 | Performance | 2020-01-08 16:30 UTC |
 | Runtime | 2020-01-15 21:00 UTC |
 | Stories | 2020-01-23 01:00 UTC |
@@ -23,6 +19,10 @@ Each Working Group provides an update on their progress and priorities roughly o
 
 | Working Group | Date |
 |----|----|
+| Outreach | 2019-12-18 16:30 UTC |
+| [Infrastructure](https://github.com/ampproject/wg-infra/wiki/Status-Update-December-2019) | 2019-12-12 01:00 UTC |
+| [Analytics](https://github.com/ampproject/wg-analytics/issues/15) | 2019-12-04 21:00 UTC |
+| [AMP4Email](https://github.com/ampproject/wg-amp4email/issues/12) | 2019-11-21 01:00 UTC |
 | [Ads](https://github.com/ampproject/wg-ads/issues/20) | 2019-11-13 21:00 UTC |
 | [Access & Subscriptions](https://github.com/ampproject/wg-access-subscriptions/wiki/Status-Update-November-2019) | 2019-11-13 21:00 UTC |
 | Viewers (no update) | 2019-10-23 20:00 UTC |
