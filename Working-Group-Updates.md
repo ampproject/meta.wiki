@@ -8,8 +8,6 @@ Each Working Group provides an update on their progress and priorities roughly o
 
 | Working Group | [Design Review](https://github.com/ampproject/amphtml/labels/Type%3A%20Design%20Review) |
 | ---- | ---- |
-| Performance | 2020-01-08 16:30 UTC |
-| Runtime | 2020-01-15 21:00 UTC |
 | Stories | 2020-01-23 01:00 UTC |
 | UI & accessibility | 2020-01-29 16:30 UTC |
 | Validation & caching | 2020-02-05 21:00 UTC |
@@ -33,7 +31,9 @@ Each Working Group provides an update on their progress and priorities roughly o
 
 | Working Group | Date |
 |----|----|
-| Outreach | 2019-12-18 16:30 UTC |
+| Runtime | 2020-01-15 21:00 UTC |
+| Performance | 2020-01-08 16:30 UTC |
+| Outreach (no update) | 2019-12-18 16:30 UTC |
 | [Infrastructure](https://github.com/ampproject/wg-infra/wiki/Status-Update-December-2019) | 2019-12-12 01:00 UTC |
 | [Analytics](https://github.com/ampproject/wg-analytics/issues/15) | 2019-12-12 01:00 UTC  |
 | [AMP4Email](https://github.com/ampproject/wg-amp4email/issues/12) | 2019-11-21 01:00 UTC |
@@ -45,7 +45,7 @@ Each Working Group provides an update on their progress and priorities roughly o
 | [Stories](https://github.com/ampproject/wg-stories/issues/17) | 2019-09-25 15:30 UTC |
 | [Runtime](https://github.com/ampproject/wg-runtime/issues/19) | 2019-09-25 15:30 UTC |
 | [Performance](https://github.com/ampproject/wg-performance/issues/18) | 2019-09-11 20:00 UTC |
-| Outreach | 2019-09-04 15:30 UTC |
+| Outreach (no update) | 2019-09-04 15:30 UTC |
 | [Infrastructure](https://github.com/ampproject/wg-infra/wiki/Status-Update-August-2019) | 2019-08-29 00:00 UTC |
 | [Analytics](https://github.com/ampproject/wg-analytics/issues/12) | 2019-08-21 20:00 UTC |
 | [AMP4Email](https://github.com/ampproject/wg-amp4email/issues/9) | 2019-08-14 15:30 UTC |
