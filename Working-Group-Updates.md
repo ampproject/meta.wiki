@@ -8,8 +8,6 @@ Each Working Group provides an update on their progress over the last ~three mon
 
 | Working Group | [Design Review](https://github.com/ampproject/amphtml/labels/Type%3A%20Design%20Review) |
 | ---- | ---- |
-| Validation & caching | 2020-02-05 21:00 UTC |
-| Viewers | 2020-02-13 01:00 UTC |
 | Access & Subscriptions | 2020-02-19 16:30 UTC |
 | Ads | 2020-02-26 21:00 UTC |
 | AMP4Email | 2020-03-05 01:00 UTC |
@@ -29,6 +27,8 @@ Each Working Group provides an update on their progress over the last ~three mon
 
 | Working Group | Date |
 |----|----|
+| [Viewers](https://github.com/ampproject/wg-viewers/issues/3) | 2020-02-13 01:00 UTC |
+| Validation & caching | 2020-02-05 21:00 UTC |
 | [UI & accessibility](https://github.com/ampproject/wg-ui-and-a11y/issues/38) | 2020-01-29 16:30 UTC |
 | [Stories](https://github.com/ampproject/wg-stories/issues/24) | 2020-01-23 01:00 UTC |
 | Runtime (no update) | 2020-01-15 21:00 UTC |
