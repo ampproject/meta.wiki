@@ -1,4 +1,4 @@
-Each Working Group provides an update on their progress and priorities roughly once every three months at an AMP Design Review.  These updates are in addition to the detailed [bi-weekly status updates](https://github.com/search?q=org%3Aampproject+label%3A%22Type%3A+Status+Update%22&type=Issues).
+Each Working Group provides an update on their progress over the last ~three months and their plans for the next ~three months at an AMP Design Review.  These updates are in addition to the detailed [bi-weekly status updates](https://github.com/search?q=org%3Aampproject+label%3A%22Type%3A+Status+Update%22&type=Issues).
 
 - [Upcoming updates](#upcoming-updates)
 - [Past updates](#past-updates)
@@ -65,7 +65,7 @@ Each Working Group provides an update on their progress and priorities roughly o
 
 # Instructions for update presenters
 
-- Cover high level updates of what your Working Group has been working on since your last update (or ~3 months) and what your priorities are for the next 3 months.
+- Cover high level updates of what your Working Group has been working on since your last update (or ~3 months) *and* what your priorities are for the next 3 months.
 - By default the WG facilitator will prepare and present the update, but the facilitator may designate someone else to fulfill these roles.
 - Aim for your update to be ~10-15 minutes.
 - Prepare your update as a wiki entry or GitHub issue in the WG repo, e.g. [access & subscriptions wiki](https://github.com/ampproject/wg-access-subscriptions/wiki/Status-Update---May-2019) and [ads issue](https://github.com/ampproject/wg-ads/issues/7).
