@@ -11,16 +11,16 @@ Each Working Group provides an update on their progress over the last ~three mon
 | Access & Subscriptions | 2020-02-19 16:30 UTC |
 | Ads | 2020-02-26 21:00 UTC |
 | AMP4Email | 2020-03-05 01:00 UTC |
-| Analytics | 2020-02-19 16:30 UTC  |
-| Bento | 2020-02-26 21:00 UTC  |
-| Infrastructure | 2020-03-05 01:00 UTC |
-| Outreach | 2020-03-11 15:30 UTC |
-| Performance | 2020-03-18 20:00 UTC  |
-| Runtime | 2020-03-26 00:00 UTC |
-| Stories | 2020-04-01 15:30 UTC |
-| UI & accessibility | 2020-04-08 20:00 UTC |
-| Validation & caching | 2020-04-16 00:00 UTC |
-| Viewers | 2020-04-22 15:30 UTC |
+| Analytics | 2020-03-11 15:30 UTC  |
+| Bento | 2020-03-18 20:00 UTC  |
+| Infrastructure | 2020-03-26 00:00 UTC |
+| Outreach | 2020-04-01 15:30 UTC |
+| Performance | 2020-04-08 20:00 UTC  |
+| Runtime | 2020-04-16 00:00 UTC |
+| Stories | 2020-04-22 15:30 UTC |
+| UI & accessibility | 2020-04-29 20:00 UTC  |
+| Validation & caching | 2020-05-07 00:00 UTC  |
+| Viewers | 2020-05-13 15:30 UTC |
 
 
 # Past updates
