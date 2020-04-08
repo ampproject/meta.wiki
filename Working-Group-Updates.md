@@ -22,7 +22,7 @@ Each Working Group provides an update on their progress over the last ~three mon
 |----|----|
 | [Outreach](https://github.com/ampproject/wg-outreach/issues/83) | 2020-04-01 15:30 UTC |
 | Infrastructure | 2020-03-26 00:00 UTC |
-| Bento | 2020-03-18 20:00 UTC  |
+| [Bento](https://github.com/ampproject/wg-bento/issues/10) | 2020-03-18 20:00 UTC  |
 | Analytics | 2020-03-11 15:30 UTC  |
 | [AMP4Email](https://github.com/ampproject/wg-amp4email/issues/16) | 2020-03-05 01:00 UTC |
 | Ads (no update) | 2020-02-26 21:00 UTC |
