@@ -8,8 +8,6 @@ Each Working Group provides an update on their progress over the last ~three mon
 
 | Working Group | [Design Review](https://github.com/ampproject/amphtml/labels/Type%3A%20Design%20Review) |
 | ---- | ---- |
-| Performance | 2020-04-08 20:00 UTC  |
-| Runtime | 2020-04-16 00:00 UTC |
 | Stories | 2020-04-22 15:30 UTC |
 | UI & accessibility | 2020-04-29 20:00 UTC  |
 | Validation & caching | 2020-05-07 00:00 UTC  |
@@ -20,6 +18,8 @@ Each Working Group provides an update on their progress over the last ~three mon
 
 | Working Group | Date |
 |----|----|
+| [Runtime](https://github.com/ampproject/wg-runtime/issues/33) | 2020-04-16 00:00 UTC |
+| Performance | 2020-04-08 20:00 UTC  |
 | [Outreach](https://github.com/ampproject/wg-outreach/issues/83) | 2020-04-01 15:30 UTC |
 | Infrastructure | 2020-03-26 00:00 UTC |
 | [Bento](https://github.com/ampproject/wg-bento/issues/10) | 2020-03-18 20:00 UTC  |
