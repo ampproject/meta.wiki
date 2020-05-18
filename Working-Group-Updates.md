@@ -13,7 +13,7 @@ Each Working Group provides an update on their progress over the last ~three mon
 | AMP4Email | 2020-06-03 15:30 UTC |
 | Analytics | 2020-06-10 20:00 UTC  |
 | Bento | 2020-06-18 00:00 UTC  |
-| Infrastructure | 2020-06-24 15:30 UTC |
+| Infrastructure | 2020-07-01 20:00 UTC |
 | Outreach | 2020-07-01 20:00 UTC |
 | Performance | 2020-07-09 00:00 UTC  |
 | Validation & caching | 2020-07-15 15:30 UTC  |
