@@ -9,11 +9,9 @@ Each Working Group provides an update on their progress over the last ~three mon
 | Working Group | [Design Review](https://github.com/ampproject/amphtml/labels/Type%3A%20Design%20Review) |
 | ---- | ---- |
 | Validation & caching | 2020-07-15 15:30 UTC  |
-| Viewers | 2020-07-22 20:00 UTC |
-| Runtime | 2020-07-30 00:00 UTC |
-| Stories | 2020-08-05 15:30 UTC |
-| UI & accessibility | 2020-08-12 20:00 UTC  |
-| Validation & caching | 2020-08-20 00:00 UTC  |
+| Runtime | 2020-07-22 20:00 UTC |
+| Stories | 2020-07-30 00:00 UTC |
+| UI & accessibility | 2020-08-05 15:30 UTC |
 | Viewers | 2020-08-26 15:30 UTC |
 
 # Past updates
