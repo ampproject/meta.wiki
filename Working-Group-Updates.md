@@ -11,7 +11,7 @@ Each Working Group provides an update on their progress over the last ~three mon
 | Validation & caching | 2020-07-15 15:30 UTC  |
 | Runtime | 2020-07-22 20:00 UTC |
 | Stories | 2020-07-30 00:00 UTC |
-| UI & accessibility | 2020-08-19 15:30 UTC |
+| UI & accessibility | 2020-08-19 00:00 UTC |
 | Viewers | 2020-08-26 15:30 UTC |
 
 # Past updates
