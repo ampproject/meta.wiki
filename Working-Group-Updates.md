@@ -10,8 +10,8 @@ Each Working Group provides an update on their progress over the last ~three mon
 | ---- | ---- |
 | Runtime | 2020-07-30 00:00 UTC |
 | Stories | 2020-07-30 00:00 UTC |
-| UI & accessibility | 2020-08-05 15:30 UTC |
 | Viewers | 2020-08-12 20:00 UTC |
+| UI & accessibility | 2020-08-20 00:00 UTC |
 
 # Past updates
 
