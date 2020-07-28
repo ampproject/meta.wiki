@@ -8,20 +8,20 @@ Each Working Group provides an update on their progress over the last ~three mon
 
 | Working Group | [Design Review](https://github.com/ampproject/amphtml/labels/Type%3A%20Design%20Review) |
 | ---- | ---- |
-| Validation & caching | 2020-07-15 15:30 UTC  |
 | Runtime | 2020-07-22 20:00 UTC |
 | Stories | 2020-07-30 00:00 UTC |
-| UI & accessibility | 2020-08-19 00:00 UTC |
-| Viewers | 2020-08-26 15:30 UTC |
+| UI & accessibility | 2020-08-05 15:30 UTC |
+| Viewers | 2020-08-12 20:00 UTC |
 
 # Past updates
 
 | Working Group | Date |
 |----|----|
+| [Validation & caching](https://github.com/ampproject/wg-caching/wiki/Status-Update-July-2020) | 2020-07-15 15:30 UTC  |
 | Performance | 2020-07-09 00:00 UTC  |
 | Outreach | 2020-07-01 20:00 UTC |
 | Infrastructure | 2020-07-01 20:00 UTC |
-| Bento | 2020-06-18 00:00 UTC  |
+| [Bento](https://github.com/ampproject/wg-bento/issues/30) | 2020-06-18 00:00 UTC  |
 | [Analytics](https://github.com/ampproject/wg-analytics/issues/25) | 2020-06-10 20:00 UTC  |
 | [AMP4Email](https://github.com/ampproject/wg-amp4email/issues/18) | 2020-06-03 15:30 UTC |
 | [Ads](https://github.com/ampproject/wg-ads/issues/30) | 2020-05-28 00:00 UTC |
