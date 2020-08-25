@@ -8,7 +8,19 @@ Each Working Group provides an update on their progress over the last ~three mon
 
 | Working Group | [Design Review](https://github.com/ampproject/amphtml/labels/Type%3A%20Design%20Review) |
 | ---- | ---- |
-
+| Access & Subscriptions |  |
+| Ads |  |
+| AMP4Email |  |
+| Analytics |   |
+| Bento |   |
+| Infrastructure |  |
+| Outreach |  |
+| Performance |   |
+| Runtime |  |
+| Stories |  |
+| UI & accessibility |  |
+| Validation & caching |   |
+| Viewers |  |
 
 # Past updates
 
