@@ -1,4 +1,4 @@
-Each Working Group provides an update on their progress over the last ~three months and their plans for the next ~three months at an AMP Design Review.  These updates are in addition to the detailed [bi-weekly status updates](https://github.com/search?q=org%3Aampproject+label%3A%22Type%3A+Status+Update%22&type=Issues).
+Each active working group will provide an update on their progress over the past ~three months and their plans for the next ~three months at an AMP [TSC Meeting](https://github.com/ampproject/meta-tsc/issues?q=is%3Aissue+is%3Aopen+label%3A%22TSC+Meeting%22).  These updates are in addition to the detailed [bi-weekly status updates](https://github.com/search?q=org%3Aampproject+label%3A%22Type%3A+Status+Update%22&type=Issues).
 
 - [Upcoming updates](#upcoming-updates)
 - [Past updates](#past-updates)
@@ -6,23 +6,28 @@ Each Working Group provides an update on their progress over the last ~three mon
 
 # Upcoming updates
 
-| Working Group | [Design Review](https://github.com/ampproject/amphtml/labels/Type%3A%20Design%20Review) |
+| Working Group | TSC Meeting |
 | ---- | ---- |
-| Access & Subscriptions | 2020-09-02 20:00 UTC |
-| Ads |  |
-| AMP4Email |  |
-| Analytics |   |
-| Bento |   |
-| Infrastructure |  |
-| Outreach |  |
-| Performance |   |
-| Runtime |  |
+| Components |  |
+| Caching |  |
+| Infrastructure |   |
+| Monetization |  |
+| Performance |  |
 | Stories |  |
-| UI & accessibility |  |
-| Validation & caching |   |
-| Viewers |  |
 
-# Past updates
+# Recent updates
+
+| Working Group | Date |
+|----|----|
+| Components |  |
+| Caching |  |
+| Infrastructure |   |
+| Monetization |  |
+| Performance |  |
+| Stories |  |
+
+
+# Older updates (archive)
 
 | Working Group | Date |
 |----|----|
@@ -94,4 +99,4 @@ Each Working Group provides an update on their progress over the last ~three mon
 - By default the WG facilitator will prepare and present the update, but the facilitator may designate someone else to fulfill these roles.
 - Aim for your update to be ~10-15 minutes.
 - Prepare your update as a wiki entry or GitHub issue in the WG repo, e.g. [access & subscriptions wiki](https://github.com/ampproject/wg-access-subscriptions/wiki/Status-Update---May-2019) and [ads issue](https://github.com/ampproject/wg-ads/issues/7).
-- Update the [issue for the design review you are presenting at](https://github.com/ampproject/amphtml/labels/Type%3A%20Design%20Review) and this wiki page to point to your update wiki page/issue.
+- Update the tracking issue for the [TSC meeting](https://github.com/ampproject/meta-tsc/issues?q=is%3Aissue+is%3Aopen+label%3A%22TSC+Meeting%22) at which you are presenting, and modify this wiki page to point to your update.
