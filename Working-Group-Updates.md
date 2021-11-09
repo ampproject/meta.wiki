@@ -1,10 +1,11 @@
-Each active working group will provide an update on their progress over the past ~three months and their plans for the next ~three months at an AMP [TSC Meeting](https://github.com/ampproject/meta-tsc/issues?q=is%3Aissue+is%3Aopen+label%3A%22TSC+Meeting%22).  These updates are in addition to the detailed [bi-weekly status updates](https://github.com/search?q=org%3Aampproject+label%3A%22Type%3A+Status+Update%22&type=Issues).
+Each active working group will provide an update on their progress over the past ~three months and their plans for the next ~three months at an [AMP TSC Meeting](https://github.com/ampproject/meta-tsc/issues?q=is%3Aissue+is%3Aopen+label%3A%22TSC+Meeting%22).  These updates are in addition to the detailed [bi-weekly status updates](https://github.com/search?q=org%3Aampproject+label%3A%22Type%3A+Status+Update%22&type=Issues).
 
-- [Upcoming updates](#upcoming-updates)
-- [Past updates](#past-updates)
+- [Upcoming Updates](#upcoming-updates)
+- [Recent Updates](#recent-updates)
+- [Older Updates](#older-updates-archive)
 - [Instructions for update presenters](#instructions-for-update-presenters)
 
-# Upcoming updates
+# Upcoming Updates
 
 | Working Group | TSC Meeting |
 | ---- | ---- |
@@ -15,7 +16,7 @@ Each active working group will provide an update on their progress over the past
 | Performance |  |
 | Stories |  |
 
-# Recent updates
+# Recent Updates
 
 | Working Group | Date |
 |----|----|
@@ -27,7 +28,7 @@ Each active working group will provide an update on their progress over the past
 | Stories |  |
 
 
-# Older updates (archive)
+# Older Updates (archive)
 
 | Working Group | Date |
 |----|----|
